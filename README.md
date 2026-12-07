@@ -92,5 +92,5 @@ Pengujian validasi server dilakukan dengan menonaktifkan validasi browser sement
 - **Hasil Uji Ulang:** Halaman form `index.php` tampil normal dan seluruh skenario pengujian berhasil dijalankan.
 
 ## Luaran Akhir
-- **Tautan Repository:** [Isi tautan repository Git]
+- **Link Repository:** (https://github.com/ibnuikhsan/buku-tamu)
 - **Tautan Video Demonstrasi:** [Isi tautan video maksimal 3 menit]
